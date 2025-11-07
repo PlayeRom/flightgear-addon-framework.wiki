@@ -1,5 +1,3 @@
-# Canvas Dialog
-
 This framework allows you to create Canvas windows in two ways:
 
 1. **Transient** – ​​the window is created only when the user executes an open action, e.g. by menu item. When the window is closed, the window is destroyed (removed from memory).
