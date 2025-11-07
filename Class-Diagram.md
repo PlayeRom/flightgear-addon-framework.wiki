@@ -1,0 +1,1 @@
+![alt Class Diagram](img/class-diagram.png "Class Diagram")
