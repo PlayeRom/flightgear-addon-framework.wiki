@@ -6,4 +6,4 @@ You can also use the multi-key command (default `:Yarfr`) to restart the Nasal f
 
 Please note that when entering a multi-key command, suggestions do not work.
 
-If you're not interested in this at all and don't want the add-on to load the Nasal classes associated with the `.env` file, you can disable this mechanism entirely. In the `/addon-main.nas` file, in the `main` function, before calling `Application.create()`, add the entry `Config.dev.useEnvFile = false;`.
+See also [.env file](.env-file) chapter.
