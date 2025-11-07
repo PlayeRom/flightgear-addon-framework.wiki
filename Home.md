@@ -1,1 +1,26 @@
-Welcome to the flightgear-addon-framework wiki!
+This is a Framework project containing a set of classes and mechanisms to help create add-ons for FlightGear.
+
+## Table of Contents
+
+1. [Features in brief](Features-in-brief)
+2. [How to install](How-to-install)
+3. [How to use it](How-to-use-it)
+    1. [Application Hooks](How-to-use-it#application-hooks)
+4. [Reload add-on and `.env` file](Reload-add‐on-and-.env-file)
+5. [Canvas Dialog](Canvas-dialog)
+    1. [`PersistentDialog` Class](Canvas-dialog#persistentdialog-class)
+    2. [Minimal example of creating a Transient dialog](Canvas-dialog#minimal-example-of-creating-a-transient-dialog)
+    3. [Minimal example of creating a Persistent dialog](Canvas-dialog#minimal-example-of-creating-a-persistent-dialog)
+    4. [Deferring Canvas loading](Canvas-dialog#deferring-canvas-loading)
+6. [Autoloader of Nasal files](Autoloader-of-nasal-files)
+7. [Namespaces](Namespaces)
+8. [Version Checker](Version-checker)
+    1. [Method 1. MetaDataVersionChecker](Version-checker#method-1-metadataversionchecker)
+    2. [Method 2. GitTagVersionChecker](Version-checker#method-2-gittagversionchecker)
+    3. [Version notation for add-on](Version-checker#version-notation-for-add-on)
+    4. [Version notation for git tags](Version-checker#version-notation-for-git-tags)
+    5. [Class diagram](Version-checker#class-diagram)
+    6. [How to notify the user about a new version?](Version-checker#how-to-notify-the-user-about-a-new-version)
+9. [Framework Config](Framework-config)
+10. [Global Variables](Global-variables)
+11. [Class Diagram](Class-diagram)
