@@ -1,0 +1,6 @@
+1. [Canvas Skeleton](https://github.com/PlayeRom/flightgear-addon-canvas-skeleton)
+2. [Logbook](https://github.com/PlayeRom/flightgear-addon-logbook)
+3. [Which Runway](https://github.com/PlayeRom/flightgear-addon-which-runway)
+4. [Aerotow Everywhere](https://github.com/PlayeRom/flightgear-addon-aerotow-everywhere)
+5. [Nasal Namespace Browser](https://github.com/PlayeRom/flightgear-addon-nasal-namespace-browser)
+6. [Add-on Menu Aggregator](https://github.com/PlayeRom/flightgear-addon-menu-aggregator)
