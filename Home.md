@@ -25,3 +25,4 @@ This is a Framework project containing a set of classes and mechanisms to help c
 10. [Framework Config](Framework-config)
 11. [Global Variables](Global-variables)
 12. [Class Diagram](Class-diagram)
+13. [Add‐ons using this Framework](Add‐ons-using-this-Framework)
