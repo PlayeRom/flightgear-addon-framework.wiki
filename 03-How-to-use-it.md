@@ -22,7 +22,7 @@ This function will be called by the framework when it's time to initialize the C
 
 ### `hookExcludedMenuNamesForEnabled`
 
-A very specific function to keep the given menu items disabled after loading the Canvas (see [Deferring Canvas loading](Canvas-Dialog#deferring-canvas-loading)).
+A very specific function to keep the given menu items disabled after loading the Canvas (see [Deferring Canvas loading](06-canvas-dialog#deferring-canvas-loading)).
 
 ### `unload`
 
