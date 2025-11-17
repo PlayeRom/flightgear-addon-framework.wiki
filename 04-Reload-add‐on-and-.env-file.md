@@ -6,4 +6,4 @@ You can also use the multi-key command (default `:Yarfr`) to restart the Nasal f
 
 Please note that when entering a multi-key command, suggestions do not work.
 
-See also [.env file](.env-file) chapter.
+See also [.env file](05-.env-file) chapter.
