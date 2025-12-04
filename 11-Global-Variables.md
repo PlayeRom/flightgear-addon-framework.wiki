@@ -20,7 +20,7 @@ Boolean variable. Defaults to false. Set to true when you set the `DEV_MODE=true
 
 ## `g_VersionChecker`
 
-Object of one of method to check the new version of yor add-on: `/framework/nasal/VersionCheck/GitTagVersionChecker.nas` or `/framework/nasal/VersionCheck/MetaDataVersionChecker.nas`. See [Version Checker](09-version-checker).
+Object of one of method to check the new version of your add-on: `/framework/nasal/VersionCheck/GitTagVersionChecker.nas` or `/framework/nasal/VersionCheck/MetaDataVersionChecker.nas`. See [Version Checker](09-version-checker).
 
 ## `MY_LOG_LEVEL`
 
