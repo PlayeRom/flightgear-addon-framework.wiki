@@ -18,7 +18,7 @@ This function will be called by the framework upon initialization. Here, you can
 
 ### `hookOnInitCanvas`
 
-This function will be called by the framework when it's time to initialize the Canvas objects ─ this will happen 3 seconds after `hookOnInit()`. Here you can instantiate your windows in Canvas.
+This function will be called by the framework when it's time to initialize the Canvas objects ─ this will happen 3 seconds after `hookOnInit()`. Here you can instantiate your windows in Canvas. Why this is needed for Canvas is explained in [Deferring Canvas loading](06-canvas-dialog#deferring-canvas-loading).
 
 ### `hookExcludedMenuNamesForEnabled`
 
